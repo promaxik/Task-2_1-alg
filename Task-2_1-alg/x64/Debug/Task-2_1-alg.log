@@ -1,0 +1,3 @@
+﻿  Task-2_1-alg.cpp
+C:\Users\maxko\source\repos\Task-2_1-alg\Task-2_1-alg.cpp(13,1): warning C4715: fibonacci_number: значение возвращается не при всех путях выполнения
+  Task-2_1-alg.vcxproj -> C:\Users\maxko\source\repos\Task-2_1-alg\x64\Debug\Task-2_1-alg.exe

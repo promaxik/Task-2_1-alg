@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maxko\\source\\repos\\Task-2_1-alg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C902366-C477-4FED-999D-9034C04D82AB}|Task-2_1-alg.vcxproj|C:\\Users\\maxko\\source\\repos\\Task-2_1-alg\\Task-2_1-alg.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C902366-C477-4FED-999D-9034C04D82AB}|Task-2_1-alg.vcxproj|solutionrelative:Task-2_1-alg.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task-2_1-alg.cpp",
+              "DocumentMoniker": "C:\\Users\\maxko\\source\\repos\\Task-2_1-alg\\Task-2_1-alg.cpp",
+              "RelativeDocumentMoniker": "Task-2_1-alg.cpp",
+              "ToolTip": "C:\\Users\\maxko\\source\\repos\\Task-2_1-alg\\Task-2_1-alg.cpp*",
+              "RelativeToolTip": "Task-2_1-alg.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-16T20:30:20.705Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
